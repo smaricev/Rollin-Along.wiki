@@ -33,7 +33,6 @@
 <li>Evidencija narudžbi i rezervacija - Stjepan Maričević</li>
 <li>Lociranje bicikla - Mijo Lučić</li>
 <li>Upravljanje incidentima – Stjepan Maričević</li>
-<li>Upravljanje incidentima – Stjepan Maričević</li>
 <li>Upravljanje profila – Stjepan Maričević</li>
 <li>Pretraživanje bicikala i zaštitne opreme – Filip Rapaić</li>
 <li>Rezervacija od strane korisnika – Mijo Lučić</li>
