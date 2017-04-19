@@ -39,7 +39,7 @@
 <li>Rezervacija od strane korisnika – Mijo Lučić</li>
 <li>Pisanje recenzije usluga – Filip Rapaić</li>
 </ol>
-<h3>2.4. Tehmologije</h3>
+<h3>2.4. Tehnologije</h3>
 <ol>
 <li>Visual Studio</li>
 <li>MySQL Workbench</li>
