@@ -39,3 +39,15 @@
 <li>Rezervacija od strane korisnika – Mijo Lučić</li>
 <li>Pisanje recenzije usluga – Filip Rapaić</li>
 </ol>
+<h3>2.4. Tehmologije</h3>
+<ol>
+<li>Visual Studio</li>
+<li>MySQL Workbench</li>
+<li>Visual Paradigm</li>
+<li>Microsoft Project</li>
+<li>Microsoft Visio</li>
+<li>GitHub</li>
+<li>Sublime Text</li>
+</ol>
+<h2>Projektni plan</h2>
+<p>Lorem ipsum</p>
