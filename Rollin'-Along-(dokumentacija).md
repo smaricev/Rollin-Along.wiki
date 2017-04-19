@@ -12,14 +12,14 @@
 <hr>
 <p>Varaždin, travanj 2017.</p>
 <hr>
-<h3>Sadržaj</h3>
-<ul>
+<h2>Sadržaj</h2>
+<ol>
 <li>1. Uvod</li>
 <li>2. Specifikacija sustava</li>
 <li>3. Projektni plan</li>
-</ul>
+</ol>
 <hr>
-<h3>Uvod<h3>
+<h2>Uvod<h2>
 <p>lorem20</p>
 <h2>2. Specifikacija zahtjeva</h2>
 <h3>2.1. Opis problema</h3>
