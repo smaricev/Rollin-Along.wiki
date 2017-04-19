@@ -19,7 +19,6 @@
 <li>Projektni plan</li>
 </ol>
 <hr>
-<ol>
 <h2>Uvod</h2>
 <p>lorem20</p>
 <h2>2. Specifikacija zahtjeva</h2>
