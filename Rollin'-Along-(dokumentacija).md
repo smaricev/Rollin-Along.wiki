@@ -9,3 +9,6 @@
 <h4>Projekt iz kolegija Programsko inženjerstvo</h4>
 <h5>Mentor projekta:</h5>
 <p>Boris Tomaš, mag. inf.</p>
+<hr>
+<p>Varaždin, travanj 2017.</p>
+<hr>
