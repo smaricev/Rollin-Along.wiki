@@ -14,7 +14,10 @@
 <hr>
 <h3>Sadržaj</h3>
 <ul>
-1. Uvod
-2. Specifikacija sustava
-3. Projektni plan
+<li>1. Uvod</li>
+<li>2. Specifikacija sustava</li>
+<li>3. Projektni plan</li>
 </ul>
+<hr>
+<h3>Uvod<h3>
+<p>lorem20</p>
