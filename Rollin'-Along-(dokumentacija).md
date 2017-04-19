@@ -12,3 +12,9 @@
 <hr>
 <p>Varaždin, travanj 2017.</p>
 <hr>
+<h3>Sadržaj</h3>
+<ul>
+1. Uvod
+2. Specifikacija sustava
+3. Projektni plan
+</ul>
