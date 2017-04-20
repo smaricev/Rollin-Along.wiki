@@ -58,3 +58,4 @@
 <p>Gantogram</p>
 <h3>3.4. Proračun projekta</h3>
 <h2>Dizajn sustava</h2>
+<h3>4.1. Dijagram klasa</h3>
