@@ -53,7 +53,7 @@
 <h3>3.1. Vodopadni model</h3>
 <p>Lorem ipsum</p>
 <h3>3.2. Projektni tim</h3>
-<p>Lorem ipsum</p>
+<p>Projektni tim za izradu desktop aplikacije Rollin' Along čine studenti Stjepan Maričević, Filip Rapaić i Mijo Lučić. Svi članovi rade vertikalno po funkcionalnostima.</p>
 <h3>3.3. Izrada plana u Microsoft Project-u</h3>
 <p>Gantogram</p>
 <h3>3.4. Proračun projekta</h3>
