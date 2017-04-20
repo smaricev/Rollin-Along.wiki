@@ -50,3 +50,11 @@
 </ol>
 <h2>Projektni plan</h2>
 <p>Lorem ipsum</p>
+<h3>3.1. Vodopadni model</h3>
+<p>Lorem ipsum</p>
+<h3>3.2. Projektni tim</h3>
+<p>Lorem ipsum</p>
+<h3>3.3. Izrada plana u Microsoft Project-u</h3>
+<p>Gantogram</p>
+<h3>3.4. Proračun projekta</h3>
+<h2>Dizajn sustava</h2>
