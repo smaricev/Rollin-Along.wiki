@@ -48,3 +48,5 @@
 <li>GitHub</li>
 <li>Sublime Text</li>
 </ol>
+## Projektni tim
+<p>Projektni tim za izradu desktop aplikacije Rollin' Along čine studenti Stjepan Maričević, Filip Rapaić i Mijo Lučić. Svi članovi rade vertikalno po funkcionalnostima.</p>
