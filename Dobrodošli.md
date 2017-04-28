@@ -1,1 +1,0 @@
-Projekt iz Programskog inženjerstva
