@@ -33,3 +33,4 @@ Dakle, naš projekt traje od (13.4.2017. – 8.6.2016.). Započinje sastankom ti
 
 # 3. Dijagram Troškova
 ![](https://github.com/foivz/r17036/blob/master/Dijagrami/Dijagram%20tro%C5%A1kova.jpg)
+Pošto je za vrijeme pisanja ove projekte dokumentacije prošao samo jedan period priložili smo dijagram troškova za prvu fazu.
