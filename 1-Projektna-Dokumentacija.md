@@ -23,6 +23,13 @@
 ![](https://github.com/foivz/r17036/blob/master/Dijagrami/zaduzenja.jpg)
 <p align="justify">Naš projektni tim se sastoji od 3 člana, te svaki od članova ima svoju ulogu u timu i funkcionalnosti koje su mu dodijeljene te ih je potrebno implementirati. Iako svaki od članova ima svoja zaduženja za koja je odgovoran također su svi članovi na određenim dijelovima poput izrade općenitih dijagrama i surađivali kako bi implementacija imala više smisla te bila kvalitetnija.  Kako se projekt sastoji od mobile i desktop aplikacije pojedine funkcionalnosti označene su sa M(mobile) ili/i D(desktop)</p>
 
-# 3. Terminski plan projekta
+# 3. Gantogram
 
 ![](https://github.com/foivz/r17036/blob/master/Dijagrami/Gantogram.jpg)
+
+Za prikaz terminskog plana projekta odlučili smo se koristiti Gantogramom. 
+
+Dakle, naš projekt traje od (13.4.2017. – 8.6.2016.). Započinje sastankom tima te definiranjem načina provedbe. Na sastanku je odlučeno da će se projekt implementirati na način da se prvo sastavi cjelokupna projektna dokumentacija, detaljno opišu sve funkcionalnosti koje bi buduća aplikacija trebala pokrivati, predočiti prikaz arhitekture sustava u pitanju kako bi se pojednostavila implementacija. Drugim riječima, potrebno je istražiti sve teoretske aspekte i izvšiti pripremu za tehnički dio. Nakon što su definirani temleji projekt kreće se sa implementacijom i sve bi trebalo biti gotovo do 8.6.2016 ukoliko ne dođe do kašnjenja. 
+
+# 3. Dijagram Troškova
+![](https://github.com/foivz/r17036/blob/master/Dijagrami/Dijagram%20tro%C5%A1kova.jpg)
