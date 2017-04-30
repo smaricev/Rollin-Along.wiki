@@ -1,0 +1,1 @@
+![](https://github.com/foivz/r17036/blob/master/Dijagrami/zaduzenja.jpg)
