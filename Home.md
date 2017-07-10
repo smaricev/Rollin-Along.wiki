@@ -1,4 +1,4 @@
-![](https://github.com/foivz/r17036/blob/master/RollingAlongMobile/Resources/drawable/logowiki.png)
+![](https://github.com/foivz/r17036/blob/master/RollingAlongMobile/Resources/drawable/RA.png)
 <br>
 ## Rollin' Along
 
